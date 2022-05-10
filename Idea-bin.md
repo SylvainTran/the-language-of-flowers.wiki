@@ -1,4 +1,6 @@
-Good ideas 💡:
+## Good ideas 💡
+
+<hr>
 
 - Visualizing fables in video games (short interactive scenes)
 - Mapping Cognitive Behavioural Therapy (CBT) themed functions onto common, proven games like Tower Defense (fend of negative automatic thoughts!)
@@ -6,3 +8,28 @@ Good ideas 💡:
 - Some art community simulation where the residents' AI is hilarious and good vibes are everywhere
 
 ***
+
+### Critical Factory 🏭
+
+*On Visualizing fables in video games (short interactive scenes)*
+
+- Fables are cool, and they're delivered super well with language. But then by using a video game, what do you hope to achieve?
+
+The video game may help you *practice* the idea experientially. The player's input could change the meaning of the fable!
+This could work if the core of the message is not erased by the game, or victimized? Ambiguity of interpretation is desirable, though. How to not be too opiniated? 🤷🏼 EXECUTION IS WHAT MATTERS. AAHH.
+
+Perhaps we can make a game about oral traditions. The player teaches NPCS around a campfire. 🏕️ 🔥 👴🏼. Inverting roles. I picture a pixelated elder and three young uns sitting around a campfire in the dark. The player simply picks things to say next (Yarn Spinner), and the young uns react (extensive emote system?) And they ask questions... The player decides what to answer back through dialogue again... Perhaps each new choices mutate by the player's selection and now it's about cultural determinism or heritage. Maybe he's just surprised by the answers... Maybe I should move on to the next idea...
+
+<hr>
+
+*On Mapping Cognitive Behavioural Therapy (CBT) themed functions onto common, proven games...*
+
+I actually made a demo technical prototype in which my version of Tower Defense WORKS PERFECTLY, earlier this month. It's absolutely 🐛 free. And by that I mean, things can shoot from Producers, and the player can place turret-like (white squares for now) structures that detect and shoot bullets at passing enemies. But instead of using lanes as in the original formula, I used a GRID (i.e., Fire Emblem ⚔️). I turned the turrets into "hero characters" (i.e., MOBAs, League of Legends) that you can click on and simply move on to another part of the map where more defense is needed. Hero characters grow with time and the player's interactions with them. NOW that sounds very entertainment-driven, because it is, but that's just the implementation context. It is the starting point, then it's like a therapeutic tool aid. 
+
+I mean for God's sake what am I making video games for? Anyways, in my version, materialized negative THOUGHTS to overcome are what's being produced by the enemy producers, and what ultimately you have to defend yourself against. 💥 (Minions come in waves, and these nastier thought characters/things spawn once in a while). Implementation-wise, on collision between a hero and a monster, a Yarn Spinner dialogue opens up in a tiny speech bubble above the enemy and the hero's head. Player picks between a few choices, one is the correct CBT re-framed rational way of interpreting the thought. Picking that one kills the enemy, the other choices allow it to pass, so the thought gets to the player's base and damages its health (and reduces score).
+
+So the whole thing is a fun CBT visualization/simulation/game. It would work with cute 2D stylized, characters and art style. The Counting Kingdom does something similar but with maths. That's where the idea came from, but the rest is me. Also, the game has two main screens: the tower defense scene, and the Lounge, where the player chills and engages in conversation (important for therapy!) with the hero characters and/or some buddy. That's where the serious CBT stuff comes in mainly, and where the player's performance (from the Tower Defense game directly!) is reviewed. Errors are reviewed, real-life addressed homework is given (a black modal screen with white text on it). Working from CBT worksheets seems to be a good idea, also. Extra mileage would be that the enemies come from the player's controlled character's narrative and story instead of being super random negative thoughts. The game's arc/story structure could follow the normal therapy **progression** model.
+
+This brings me to the issue of re-using prior techniques, technical prototypes, and general feasibility tests. If I picked this idea, then I know implementation wise that it works. Can designers be allowed to R&D technical ideas like these, and then start new projects bringing these almost directly? Could I just rework the design details here? I do have my process (paper prototypes, mainly), but not the commits.
+
+<hr>
