@@ -1,1 +1,5 @@
-Welcome to the speculative-futures-project-2 wiki!
+You're inside my home! :fearful::sweat_drops:
+<hr>
+:point_right: Process Journal
+
+:point_right: Something Fancy Here
