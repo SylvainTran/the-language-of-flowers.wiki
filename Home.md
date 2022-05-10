@@ -1,5 +1,8 @@
-You're inside my home! :fearful::sweat_drops:
-<hr>
-:point_right: Process Journal
+*User clicked on Wiki.*
 
-:point_right: Something Fancy Here
+You're inside my home! Do whatever you must. :fearful::sweat_drops:
+<hr>
+
+:point_right: [Process Journal](https://github.com/SylvainTran/speculative-futures-project-2/wiki/Process-Journal) 📖
+
+:point_right: Something Fancy Here 🚧👷🏼🚧 
