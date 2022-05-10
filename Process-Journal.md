@@ -6,7 +6,7 @@ Estimated Time To Read: :woman_shrugging:
 
 <hr>
 
-Bite #1: Don't you hate those long, unending pages scrolling down? Me too. That's why herperlinks exist. Due. Below.
+Bite #1: Don't you hate those long, unending pages scrolling down? Me too. That's why I put hyperlinks below:
 
 ### May 2022
 - Links here.
