@@ -36,3 +36,7 @@ Nobody READS that much. Hopefully these tiny little icons bring some joy to your
 - _Today_
 
 I made a list over the past few days of what I kind of feel confident about using, technically speaking (at an elementary level, of course), in the project(s). I'll post up about this later, if I can find a way to be more concise.
+
+### May 10th, 2022. 8:24 AM.
+
+# Sylvain dumped a few core ideas into the [Idea bin page](https://github.com/SylvainTran/speculative-futures-project-2/wiki/Idea-bin) 💡.
