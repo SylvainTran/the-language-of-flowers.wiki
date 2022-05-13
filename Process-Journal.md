@@ -40,3 +40,14 @@ I made a list over the past few days of what I kind of feel confident about usin
 ### May 10th, 2022. 8:24 AM.
 
 # Sylvain dumped a few core ideas into the [Idea bin page](https://github.com/SylvainTran/speculative-futures-project-2/wiki/Idea-bin) 💡.
+
+### May 13th, 2022, 2:50 PM.
+
+After discussing our week's progress, I settled on making a "CBT Game". Remains to understand the narrative structure and finer details of materializing the game, for which I should already plan and do prototypes on paper for next week. I know there are clear problems in the design already and I need to analyze both my own "requirements" or goals and perhaps look for certain references. Pippin let me know about I will also import the project's previous prototype into the repository this weekend and work on things.
+
+### Sylvain's looking into why he's doing this CBT game.
+
+I think that there are a lot of people who struggle to understand, cope, or work with their feelings out there. As university people, we're pretty well adjusted, in this framework I assume that this is not the case for most people in reality. What would a futuristic therapy look like, considering methods like CBT today, and how would it be marketed or documented by futuristic creative agencies or corporations?
+
+
+
