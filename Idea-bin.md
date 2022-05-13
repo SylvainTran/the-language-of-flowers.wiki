@@ -8,6 +8,7 @@
 - Some art community simulation where the residents' AI is hilarious and good vibes are everywhere
 - Trying to think about something true to myself, something that would feel happy putting two months in later...
 - Speculative spirituality of the future (two friends share time with each other, at the end they take an elevator in the sky and go to church together?)
+- Speculative spirituality in the architecture and lighting. Designing a heavenly/utopia spiritual place online. Experience of peace and repose. Birds chirping. Bag's end music. Goal to lessen pain/burden/bring joy.
 
 ***
 
