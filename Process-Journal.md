@@ -47,7 +47,7 @@ After discussing our week's progress, I settled on making a "CBT Game". Remains 
 
 ### Sylvain's looking into why he's doing this CBT game.
 
-I think that there are a lot of people who struggle to understand, cope, or work with their feelings out there. As university people, we're pretty well adjusted, in this framework I assume that this is not the case for most people in reality. What would a futuristic therapy look like, considering methods like CBT today, and how would it be marketed or documented by futuristic creative agencies or corporations?
+I think that there are a lot of people who struggle to understand, cope, or work with their thoughts, behaviours and feelings out there. As university people, we're pretty well adjusted, in this framework I assume that this is not the case for most people in reality. What would a futuristic therapy look like, considering methods like CBT today, and how would it be marketed or documented by futuristic creative agencies or corporations?
 
 
 
