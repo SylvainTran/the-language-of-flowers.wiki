@@ -7,6 +7,9 @@
 - Some game in which you click on tiles which have roads on them and you can place them around in a jigsaw to enable people to walk on them, and meet
 - Some art community simulation where the residents' AI is hilarious and good vibes are everywhere
 
+- [Fri May 13 2022]: 
+- Speculative spirituality of the future (two friends share time with each other, at the end they take an elevator in the sky and go to church together?)
+
 ***
 
 ### Critical Factory 🏭
