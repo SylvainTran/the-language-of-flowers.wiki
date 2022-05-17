@@ -28,7 +28,7 @@ Bite #2: How to make :video_game: more like :performing_arts: or :art:? And how 
 
 ### May 9th, 2022. 11:25 PM.
 
-# He puts emotes everywhere now, and thinks it's cool. 😭
+# Sylvain put emotes everywhere now, and thinks it's cool. 😭
 
 I'm putting emotes everywhere after re-reading my previous project repository. My apologies to 🌍. 
 Nobody READS that much. Hopefully these tiny little icons bring some joy to your day.
@@ -45,6 +45,14 @@ I made a list over the past few days of what I kind of feel confident about usin
 
 After discussing our week's progress, I settled on making a "CBT Game". Remains to understand the narrative structure and finer details of materializing the game, for which I should already plan and do prototypes on paper for next week. I know there are clear problems in the design already and I need to analyze both my own "requirements" or goals and perhaps look for certain references. Pippin let me know about "Why Not Games"'s own version of Tower Defence in conjunction with cognition (Note: my approach is not the same. I want to emphasize experience, story and social relationships - both with the self and others). I will also import the project's previous prototype into the repository this weekend and work on things.
 
-### Sylvain's looking into why he's doing this CBT game.
+# Sylvain's looking into why he's doing this CBT game.
 
 I think that there are a lot of people who struggle to understand, cope, or work with their thoughts, behaviours and feelings out there. As university people, we're pretty well adjusted so this may look like "common sense". But in this framework, I assume that this is not the case for most people in reality. Specifically, I anticipate that mental health needs for society will only grow, and will take more space in the air then presently when thinking about health in general (physical vs. mental health fusion in a sci-fi? LOVE the psychological therapist on board on the Mass Effect 2 ship, sending you emails about the crew's mental health. Might look into that again.), but a larger, profitable (and materialized) industry. So here's the real question: where does Psychological therapy begin and where does Materiality end? What would a futuristic therapy look like (onboard a spaceship on the long voyage? on a colony? on earth?), considering methods like CBT today, and how would it be marketed or documented by futuristic creative agencies or big corporations?
+
+### May 16th, 2022, 11:32 PM.
+
+After reflecting about Pippin's pragmatic approach to artistic expression/work, I decided to do somewhat the same and focus on outputting using _what I could__ at the moment. What is it that I can do, need to do, and want to do at the moment? This led to merging my ongoing work learning Unity more deeply (going for the professional certification this summer!) as well as my work struggling to keep up with frontend frameworks like React.js and Bulma, etc. for a Co-op internship in the Fall. Because I'm working on my portfolio website as well, the idea naturally occurred in parallel to re-use/re-contextualize my portfolio website's structural layouts/elements, a frontend project that I needed to do (an E-learning system), and somehow, my Unity tower defence CBT prototype. All of these weren't mutually exclusive, given how Unity exports to WebGL, which means it can function the same as Three.js, A-Frame or Phaser.js. Since I know Unity more than these, and given that Unity is superior in editing and building capacity etc., it was fairly straightforward to decide to go ahead and attempt a prototype with Unity embeds in my E-learning system. Looking at the API, it all seems completely possible to communicate between Unity and the DOM, in both directions, and desirable to try doing so. Encouraged by the thought, I quickly put together (by re-using past React.js components in my own library) a sketch of the general idea/interface which only has the base structure but is very telling nonetheless. I found it a lot of fun generating random narrative moments that used the same HTML structure as my portfolio, almost exactly, but in a video game diegetic capacity. This led to three or four sample experiences without their image or teaser clip (again re-using a portfolio gallery structure) and without the actual "play" button for each of these mini-experiences yet.
+
+But the last thing I wanted to try and rapidly prototype first was to capture a few in-game experiences' screenshots and clips, and put them into the website before any "play" function exists...
+
+# Sylvain just pushed a major key design moment commit that plans to incorporate Unity embeds in a web E-Learning interface.
