@@ -39,3 +39,8 @@ Working from CBT worksheets seems to be a good idea, also. Extra mileage would b
 This brings me to the issue of being allowed to re-use prior techniques, technical prototypes, and general feasibility tests in a new project. If I picked this idea, then I know implementation wise that it works, at least initially. There's solid foundation groundwork. More time on the important stuff, the finnicky details that expose the concept well (❗). But we're doing MDM, and I didn't for some reason write extensive design rationale when I committed (will do for this project, though!). I was in some kind of trance or flow for five days straight, implementing the stuff and keeping to myself. Can designers be allowed to R&D technical ideas like these, and then start new projects bringing these almost directly? Could I just rework the design details here? I do have my process (paper prototypes, mainly). Would the MDM process be allowed to start at this stage of that idea/project?
 
 <hr>
+
+# Development 
+
+I work better if I focus on lean, fast development which is graphics, text, arts-based first. I can't focus on code or systems for the life of me. It gets weird and complex.
+
