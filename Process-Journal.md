@@ -76,7 +76,7 @@ But the last thing I wanted to try and rapidly prototype first was to capture a 
 
 After about two weeks of deliberation and prototyping various almost unrelated technical ideas around the very broad theme of CBT... (Hoping that I didn't frustrate Pippin haha)
 
-Sylvain just found the very specific, narrowed down theme of the theme of CBT, which is the specific set of decisions occurring in the very specific moment in time in almost every species where a thing decides to move on from their parents for the first time, for good. Unification... And to speculate how this may be different in the future.
+Sylvain just found the very specific, narrowed down theme of the theme of CBT, which is the specific set of decisions occurring in the very specific moment in time in almost every species where a thing decides to move on from their parents for the first time, for good. Unification... And to speculate how this may be different (or the same?) in the future.
 
 The technical idea, currently experimental idea, is to use the free-form of web to manipulate 3D embeds in a website with ease, and allow the sketch to communicate with that embed. The fragmented nature of that interaction is what potentially may be interesting for the player to attempt to unify concretely. Remains to test this.
 
@@ -84,4 +84,4 @@ The conceptual idea, also not totally clear, is to show a series of sketches whe
 
 The software engineering idea is to define a very specific domain model using concrete actors. Once I have a full dressed use case, I can create a specific scenario, based on a template that is easy to reason about, which gives me all the steps in the game. Once this is VERY clear, I can proceed, and further refine paper and code prototypes.
 
-# Sylvain decided on a very narrow element of speculative CBT that he found interesting, which magically made everything clear. _CBT game => E-Learning CBT Game_ =>  
+# Sylvain decided on a very narrow element of speculative CBT that he found interesting, which magically made everything clear. _CBT game => E-Learning CBT Game_ => Hold on for now!
