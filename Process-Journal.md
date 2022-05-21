@@ -80,6 +80,8 @@ Sylvain just found the very specific, narrowed down theme of the theme of CBT, w
 
 The technical idea, currently experimental idea, is to use the free-form of web to manipulate 3D embeds in a website with ease, and allow the sketch to communicate with that embed. The fragmented nature of that interaction is what potentially may be interesting for the player to attempt to unify concretely. Remains to test this.
 
-The conceptual idea, also not totally clear, is to show a series of sketches where the player can break expectations in common use cases in a funny way. Then after the laughs are good and over, I would lead the user into the real premise, or more serious version of the idea, and it would feel interesting overall at that moment I think. There we go. All done. Amazing. Now to do it and be faithful and disciplined enough to defend the idea to the end, just like with the first prototype.
+The conceptual idea, also not totally clear, is to show a series of sketches where the player can break expectations in common use cases in a funny way. Then after the laughs are good and over, I would lead the user into the real premise, or more serious version of the idea, and it would feel interesting overall at that moment I think. There we go. All done. Amazing. Now to do it and be faithful and disciplined enough to defend the idea to the end, just like with the first prototype. And also to manage context-switching and memory problems, and motivation, and limited resources left.
 
-# Sylvain decided on a very narrow element of speculative CBT that he found interesting, which magically made everything clear. 
+The software engineering idea is to define a very specific domain model using concrete actors. Once I have a full dressed use case, I can create a specific scenario, based on a template that is easy to reason about, which gives me all the steps in the game. Once this is VERY clear, I can proceed, and further refine paper and code prototypes.
+
+# Sylvain decided on a very narrow element of speculative CBT that he found interesting, which magically made everything clear. _CBT game => E-Learning CBT Game_ =>  
