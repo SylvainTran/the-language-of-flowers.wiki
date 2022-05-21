@@ -74,10 +74,12 @@ But the last thing I wanted to try and rapidly prototype first was to capture a 
 
 ### May 21th, 2022, 8:49 AM
 
-After about two weeks of deliberation and prototyping various almost unrelated technical ideas around the very broad theme of CBT...
+After about two weeks of deliberation and prototyping various almost unrelated technical ideas around the very broad theme of CBT... (Hoping that I didn't frustrate Pippin haha)
 
-Sylvain just found the very specific, narrowed down theme of the theme of CBT, which is the specific set of decisions occurring in the very specific moment in time in almost every species where a thing decides to move on from their parents for the first time, for good. Unification...
+Sylvain just found the very specific, narrowed down theme of the theme of CBT, which is the specific set of decisions occurring in the very specific moment in time in almost every species where a thing decides to move on from their parents for the first time, for good. Unification... And to speculate how this may be different in the future.
 
 The technical idea, currently experimental idea, is to use the free-form of web to manipulate 3D embeds in a website with ease, and allow the sketch to communicate with that embed. The fragmented nature of that interaction is what potentially may be interesting for the player to attempt to unify concretely. Remains to test this.
 
-The conceptual idea, also not totally clear, is to show a series of sketches where the player can break expectations in common use cases in a funny way. Then after the funniness is over, I would lead the user into the real premise, or more serious version of the idea, and it would feel interesting overall at that moment I think.
+The conceptual idea, also not totally clear, is to show a series of sketches where the player can break expectations in common use cases in a funny way. Then after the laughs are good and over, I would lead the user into the real premise, or more serious version of the idea, and it would feel interesting overall at that moment I think. There we go. All done. Amazing. Now to do it and be faithful and disciplined enough to defend the idea to the end, just like with the first prototype.
+
+# Sylvain decided on a very narrow element of speculative CBT that he found interesting, which magically made everything clear. 
