@@ -85,3 +85,7 @@ The conceptual idea, also not totally clear, is to show a series of sketches whe
 The software engineering idea is to define a very specific domain model using concrete actors. Once I have a full dressed use case, I can create a specific scenario, based on a template that is easy to reason about, which gives me all the steps in the game. Once this is VERY clear, I can proceed, and further refine paper and code prototypes.
 
 # Sylvain decided on a very narrow element of speculative CBT that he found interesting, which magically made everything clear. _CBT game => E-Learning CBT Game_ => Hold on for now!
+
+notes: it's about reworking the form. That's what always confuses me. How do I approach the idea's form?
+notes 2: about "shitting the final idea out". Maybe when facing deadlines and hitting the realization of very constrained situation, the designer awakens and realizes they can't afford to either procrastinate or be confused or to change their mind constantly anymore. So you make a big synthesis of what you did before (aversion to loss?) and make up your mind that it may be the best idea yet. After convincing yourself it's good enough to move on, then you have a final "starting" idea?
+
