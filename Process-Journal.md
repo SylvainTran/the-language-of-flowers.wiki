@@ -71,3 +71,12 @@ But the last thing I wanted to try and rapidly prototype first was to capture a 
 - https://api.jquery.com/data/
 - https://emscripten.org/docs/porting/connecting_cpp_and_javascript/Interacting-with-code.html
 - https://styled-components.com/docs/advanced#style-objects
+
+### May 21th, 2022, 8:49 AM
+
+## After about two weeks of deliberation and prototyping various almost unrelated technical ideas around the very broad theme of CBT...
+
+# Sylvain just found the very specific, narrowed down theme of the theme of CBT, which is the specific set of decisions occurring in the very specific moment in time in almost every species where a thing decides to move on from their parents for the first time, for good. Unification...
+
+## This general idea is framed around the technique of building use cases.
+## The second, currently experimental idea is to use the free-form of web to manipulate 3D embeds in a website with ease, and allow the sketch to communicate with that embed. The fragmented nature of that interaction is what potentially may be interesting for the player to attempt to unify concretely. Remains to test this.
