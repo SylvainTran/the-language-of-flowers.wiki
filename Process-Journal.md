@@ -87,3 +87,7 @@ https://stackoverflow.com/questions/20526933/html-moving-phaser-into-container-d
 # Added the working multimedia web prototype with the Phaser instances in it!
 
 ### (It's called "Cybertext" / Ergodic Literature.)
+
+### May 26th, 2022 10:38 AM
+
+It's been a while since the last update. I've created a few test asperite pixel art scenes, and now that the "form" thinking is over, I need to switch to the "content" thinking mode.
