@@ -42,5 +42,4 @@ This brings me to the issue of being allowed to re-use prior techniques, technic
 
 # Development 
 
-I work better if I focus on lean, fast development which is graphics, text, arts-based first. I can't focus on code or systems for the life of me. It gets weird and complex.
-
+I work better if I focus on lean, fast development which is graphics, text, arts-based first. I can't focus on code or systems for the life of me. It gets weird and complex. Note: Cognitive effort in switching from form thinking to content thinking?
