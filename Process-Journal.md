@@ -91,3 +91,8 @@ https://stackoverflow.com/questions/20526933/html-moving-phaser-into-container-d
 ### May 26th, 2022 10:38 AM
 
 It's been a while since the last update. I've created a few test asperite pixel art scenes, and now that the "form" thinking is over, I need to switch to the "content" thinking mode.
+
+### The Tower Defence Thing
+
+If I focus on tower defense, I still need to scale levels, difficulty, and that increases scope towards the "fun/challenging" direction, on top of "discussing" the theme or making variations of the mechanics to speak about the theme. Either way, it's hard.
+If I embed the tower defense in the storybook, as one of the flickable pages to go to, then I don't have to scale up or down because the (storybook) context gives meaning to the tower defense game for free.
