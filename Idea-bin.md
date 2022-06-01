@@ -11,6 +11,7 @@
 - Speculative spirituality in the architecture and lighting. Designing a heavenly/utopia spiritual place online. Experience of peace and repose. Birds chirping. Bag's end music. Goal to lessen pain/burden/bring joy. Documentary game about following a Bard's journey/visit into that village. He interviews people living in that utopic space and records his thoughts along every step. Prompt: experience of traveling around the elf village in Lineage 2 a loooong time ago with sister and friends.
 - Speculative future E-learning interfaces, commodification, and CBT.
 - Subverting engineering use cases into stupid one-scene games. Focusing on the context of the interaction.
+- Subverting Click Jacking to some artistic end into my sketches
 ***
 
 ### Critical Factory 🏭
