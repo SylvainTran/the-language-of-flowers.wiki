@@ -38,7 +38,12 @@
 
 ![proto3-1](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto3/IMG_20220607_084121215.jpg)
 
+The user can interact with certain parts of the carousel like in most adventure games.
+Certain items trigger a slide/fade in to a video embedded in an adjacent carousel cell (usually a cell above the current scene).
+
 ![proto3-2](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto3/IMG_20220607_084144215.jpg)
+
+The swiping/flickering interaction could trigger events to alter the content of the scenes (not shown here).
 
 ![proto3-3](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto3/IMG_20220607_084209604.jpg)
 
