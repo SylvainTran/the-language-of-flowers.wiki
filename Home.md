@@ -7,4 +7,4 @@ You're inside my home! Do whatever you must. :fearful::sweat_drops:
 
 :point_right: Something Fancy Here 🚧👷🏼🚧 
 
-:point_right: Illustrations. YES, PICTURES. FINALLY. GOD. 🚧👷🏼🚧 
+:point_right: [Paper Prototypes/Illustrations/Misc. YES, PICTURES. FINALLY. GOD.](https://github.com/SylvainTran/speculative-futures-project-2/wiki/Paper-Prototypes-and-Misc.) 🚧👷🏼🚧 
