@@ -12,6 +12,8 @@
 - Speculative future E-learning interfaces, commodification, and CBT.
 - Subverting engineering use cases into stupid one-scene games. Focusing on the context of the interaction.
 - Subverting Click Jacking to some artistic end into my sketches
+- Churches in the Future: A person (or robot?) documents their experience going to the church/confession. Journals about them. Puts observations, ideas, impressions, interviews, impressions in folders/inventory
+
 ***
 
 ### Critical Factory 🏭
