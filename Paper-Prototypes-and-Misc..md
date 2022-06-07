@@ -56,3 +56,9 @@ The swiping/flickering interaction could trigger events to alter the content of 
 ![proto3-7](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto3/IMG_20220607_084433576.jpg)
 
 ![proto3-8](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto3/IMG_20220607_084514987.jpg)
+
+### Prototype 4: Expanding on the last prototype
+
+![proto4-1](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto4/IMG_20220607_160000263.jpg)
+
+![proto4-2](https://github.com/SylvainTran/interactive-storybook/blob/main/Documentation/paper_prototypes_etc/proto4/IMG_20220607_160043751.jpg)
