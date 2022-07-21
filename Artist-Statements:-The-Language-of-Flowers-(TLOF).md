@@ -1,0 +1,9 @@
+
+===
+
+The Language of Flowers (TLOF) explores different ways of being together with others in a set of different virtual environments and user interfaces. It is somewhere between a cybertext narrative and a social simulation. It is a collection of ephemeral or fragile "moments of togetherness" as often materialized in video games. To that effect, some of the "apps" inside the "metaverse app", are mock games with mock friendships, showing chat rooms, private message conversations, dungeon parties, emails received from others, and shared moments in video games. Interactions with social AI attempts to merge and reconnect together through different media environments, sometimes hoping to disturb the player in a new way. TLOF also connects and explores the idea or effect of religiosity and spirituality in video games through this complex simulation of social dynamics, exploring the importance of virtual bodies in virtual worlds, and the imagined, textualized or desired presence of others.
+
+===
+
+
+Tags: Fictional (and maybe actual later) Otherness/Togetherness in virtual settings, Otherness/Togetherness in spiritual or religious virtual/video game settings, Using authored text media to explore these, Using procedural and gameplay elements to explore these, Exploring ideas about faith in video games, context-based relationship dynamics, intermedia digital relationship dynamics (Transplacement), the narrative arc/structure of social relationships, Using research creation (mirroring) for investigating cyber social psychology, online relation dynamics, social intimacy perception and friendship making, Christian values in media, God perception, Pragmatic framework for understanding and affording relationship building/context with God through media, and video games, prayer virtual scaffolding elements
