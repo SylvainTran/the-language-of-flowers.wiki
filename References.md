@@ -11,6 +11,8 @@ https://bookriot.com/digital-literature/
 
 https://www.youtube.com/watch?time_continue=192&v=Rv70rKU-A6c&feature=emb_title
 
+https://www.youtube.com/watch?v=CuC9vSXiOUE
+
 ### José Aburto
 
 https://elmcip.net/node/10838 - Small Poetic Interfaces – The End of Click
