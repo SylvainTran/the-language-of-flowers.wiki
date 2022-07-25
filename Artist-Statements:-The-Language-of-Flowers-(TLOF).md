@@ -2,6 +2,6 @@ The Language of Flowers (TLOF) explores different ways of being together with ot
 
 <hr>
 
-Questions explored or asked: How is the sensation of being or talking to others online apprehended in different virtual contexts? What are the challenges in designing social user interfaces that attempt to create a sense of otherness or togetherness in video games? How may spirituality be understood through the social systems present in video games?
+Questions explored or asked: What if Hamlet-kind of characters met in a modern interface/interactive context? How is the sensation of being or talking to others online apprehended in different virtual contexts? What are the challenges in designing social user interfaces that attempt to create a sense of otherness or togetherness in video games? How may spirituality be understood through the social systems present in video games?
 
 Tags: Fictional authorship of Otherness/Togetherness in virtual settings, Otherness/Togetherness in spiritual or religious virtual/video game settings, procedural and gameplay elements of togetherness, systems of faith and spirituality in video games, context-based relationship dynamics, intermedia dynamics of social systems in user interfaces and games
