@@ -2,6 +2,8 @@ The Language of Flowers (TLOF) explores different ways of being together with ot
 
 The second intention was to delve into deeply into a character design/psyche and explore how technology (apps installed on their account) reveal their beliefs, bias, emotions and struggles as related to God, religion and spirituality. Basically a digital psyche documentary / exploration.
 
+A new related intention is to explore **autobiography in video games**. One of the characters that the player can talk to, is myself, in the game. In my dialogues, I would speak as I were speaking here about my own life. I have played games like Cibele before that leaned in the autobiography, but not almost directly (some details were swapped out). In this game though, it is pure autobiographical - down to the 3D model of myself.
+
 <hr>
 
 Questions explored or asked: What if Hamlet-kind of characters met in a futuristic or modern interface/interactive context? What does external psyche look and feel like - going through someone's personal apps? How is the sensation of being or talking to others online apprehended in different virtual contexts? What are the challenges in designing social user interfaces that attempt to create a sense of otherness or togetherness in video games? How may spirituality be understood through the social systems present in video games?
