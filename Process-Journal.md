@@ -2,16 +2,7 @@
 
 Where I put my thoughts on Games as Research. :lab_coat:
 
-Estimated Time To Read: :woman_shrugging:
-
-<hr>
-
-### May 2022
-- Links here.
-### June 2022
-- Links here.
-### July 2022
-- Links here.
+Estimated Time To Read: More than 15 minutes
 
 <hr>
 
@@ -136,4 +127,11 @@ I also revamped the party join feature and single player view for the quest idle
 On another technical note, communicating with Unity from the browser and vice-versa has been an incredible pain. The Angular life cycle is definitely making it trickier than not, too. Not sure how that's gonna go yet. The 3D modelling / texturing is also a bit painful. Been using kitbashing, but I am balking at the details.
 
 The .tsv conversation system works like a charm. That's the merit of doing my own things - I can customize something to my project's needs. I think relying on a framework for this would be daunting given the weirdness of my project... Finally, there's still some logic to take care of in the quest idler app. I've previously tested the backend API (the Forms API has potential, too), but there's a lot of systems to link yet. I'm having tremendous fun though and I think it's almost done!
+
+### Wed, Aug. 3th, 2022, 6:09 PM
+
+I've just created a first release build tagged alphabetically this time (no weird, cold numbers like last time) - Ananias. In Ananias, the player can talk mainly to the 'herohero' character in the party quests. Anyways, the details are in the releases page. 
+
+It's worth saying that I've added a few more branches since last time - the development could really have branched out in a different one especially, with the poem-experiment branch. I left the changes tehre because I thought the dynamic poem building thing was way too distracting during the game (a lot more than just clicking and seeing monsters' hp go down). Really, the focus or attention that I want to call is on TWO core things: the poems/sonnets articulated by the characters, and the characters' text vs. 3D representation (not there yet) in their digital expressions and life. The quest idler's party dungeon minigame thing is _really_ background stuff. That's the point of the whole clicker idea. To get the prototype working but also to not take away attention from the poem. The reasoning behind this is mostly based on Tom Konyves's video poetry experiments - he basically mentions that it's hard to not overwhelm or distract the reader too much with a video (and in this case, a game) in the background. Ideally I'd look into a way to supplement the poem with the gameplay, but I'll content myself with a clicker for now... The text feedback seemed especially important. Anyhow, my focus is now on fleshing out the dialogues in the quest idler, and finishing up the character models for the Chat Homes 3D... Once I get a decent bouncing going on between those two apps, hopefully I can move on to other ideas.
+
 
