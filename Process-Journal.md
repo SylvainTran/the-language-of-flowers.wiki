@@ -141,3 +141,8 @@ I have finished my summer class (Intro to Software Engineering) yesterday, and f
 
 Anyways, the last time I checked in, I was working on the hair of a 3D character. I found an easy way to make hair tubes so I'll finish that up. The poetry and conversations have to be updated as well: I'm putting in more tonight.
 
+
+### Fri, Aug. 12th, 2022. 10:02 AM
+
+Tested positive for COVID. Throat's on fire. Not sure what will happen to me, but I'm eager to work on this again. Made progress yesterday.
+
