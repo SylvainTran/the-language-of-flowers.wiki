@@ -146,3 +146,10 @@ Anyways, the last time I checked in, I was working on the hair of a 3D character
 
 Tested positive for COVID. Throat's on fire. Not sure what will happen to me, but I'm eager to work on this again. Made progress yesterday.
 
+### Sat, Aug. 13th, 2022. 11:46 AM
+
+I just finished up Intro to Software Engineering's final project yesterday, so I'm back to this project until it's done. I'm going to get back into finishing up the sonnets and the conversation prompts and the 3D. 
+
+A few days ago, I've got the hair technique mostly understood, and I had retopologized the face before that. Next was the eye's and face's texture to do. Then, simple low poly and sculpted clothing, and then basic auto rig and mixamo animations. I'll be able to re-use those things and it'll be done, but mainly for my project it's just the desire to see a character come to life in two different representations (text vs. 3D) and see how that plays overall, psychologically.
+
+I wanted to make the observation that sometimes you really do run into people who are like video game characters... I guess the normal thing to say is that video game characters can be like people, yet how uncanny this whole directional perception is.
