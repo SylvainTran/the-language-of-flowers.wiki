@@ -157,3 +157,7 @@ I wanted to make the observation that sometimes you really do run into people wh
 ### Wed, Aug. 17th, 2022. 12:54 PM
 
 So the major design issue right now is how jarring switching between card views is. Ironically that was the whole point so it may just be fatigue at this point, but aesthetically it isn't the most pleasing or coherent. I'm looking for making the cards' look harmonious, despite being different apps of different origins. The 2D vs 3D is hard to balance. I decided to remove the player's input controls in the 3D view (chathomes), focusing instead of "looking" as I felt it was too complex to switch from 2D to 3D. Focusing on back and forth movement between the quest idler (2D) and the chat homes (3D). It's difficult to balance. I removed the complex environments in 3D in favor of a simpler view, and added books / readers so that it's all more about reading / poetry / writing rather than exploration. 
+
+_Refocus_
+
+The design goal at this point is to make the user experience more harmonious and less confusing. Also to make it all centered on one primary action or goal: reading in its various forms. For that end, I want to prioritize reducing chaos and complexity to lessen the cognitive load. That principle or decision was already followed through the previous choices (simple clicker game to move on through screens), but now the goal is to extend that principle to the 3D view as well.
