@@ -163,6 +163,9 @@ _Refocus_
 The design goal at this point is to make the user experience more harmonious and less confusing. Also to make it all centered on one primary action or goal: reading in its various forms. For that end, I want to prioritize reducing chaos and complexity to lessen the cognitive load. That principle or decision was already followed through the previous choices (simple clicker game to move on through screens), but now the goal is to extend that principle to the 3D view as well.
 
 
+![new ios interface + jumping into quest idler app](https://github.com/SylvainTran/the-language-of-flowers/blob/main/Documentation/ios%20mode.gif)
+
+
 _Interface of 3D interaction_
 
 I decided to switch from a navigation focus to a "looking" focus, and keep it related to "reading" as previous cards are focused on that as well. "otherness/presence" through words and reading is therefore the main focus now. I believe the project is too complex to try other modalities on top of it before it all becomes jarring, so I'm going to focus on the lightness of text.
