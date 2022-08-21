@@ -217,3 +217,9 @@ And metaphysically and physically present in the Eucharist. The meaning of body 
 People ask, how to pursue God? Being raised in a catholic family helps but is not the end - many people are raised in catholic families and choose to abandon their faith. God said that He allows Himself to be found easily, and that to those who knock the door will open. Praying, seeking and pursuing is a response to God's direct action in the heart: choosing to open those doors is in our free will. While alive, we should call and seek Him, because once dead it is too late. As for me, I simply desired those things for myself as well, and increasingly so during my twenties. I am still a sinner and stumble on bad habits and such, but in the end I want to strive to become more like Jesus with each day.
 
 It doesn't matter what I do, but I love the idea of being playful about it. I'd like in other projects to focus more on the aspects of love and joy in faith, but for this project, it was more oriented towards a person's spiritual journey. My concern was and still is, how do I put this message into the game? As written in the artist statements, I think I could work with the SMS system and change how the character is initially presented as a real person, then as an AI, and then shockingly as a supernatural... angel... The thoughts are interesting - they are above the story and above the game. God's presence is ultimately to be in us, our bodies. That is the goal of saints. How could technology contribute to sainthood? We are left with an open mystery and vagueness. An open-ended ending, and multiple interpretations (the game ends with the protagonist's boss explaining that Cyfer was too emotionally attached to the subject (Autumn) and might benefit from a sabbatical or retirement. The real person had been dead all along as later learned in the game...
+
+_Attachment to Evil_
+
+_Open air streams_
+
+_Flames in the Dark_
