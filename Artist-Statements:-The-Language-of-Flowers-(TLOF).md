@@ -1,4 +1,4 @@
-Revision 2
+Revision 2 (what is being speculative here?
 
 I was thinking about SVGs and how to use them to speak in second person. About the medium. A leading question was, how to use the interactions that I have to say something about the interactions, in a speculative way? 
 
