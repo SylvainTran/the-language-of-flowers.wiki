@@ -233,11 +233,9 @@ The most important and interesting design moment was definitely commit #a9930969
 
 Here's the link to the commit's details: [Most Interesting Commit](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d)
 
-In that commit, for the specific script file [here](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-0bbfe934f8dae9f2a28b3fee2832a43b8fafeb82e66032053468bb665c204915), 
+In that commit, for the specific script file [here](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-0bbfe934f8dae9f2a28b3fee2832a43b8fafeb82e66032053468bb665c204915), I had completely removed and changed some of the messages of the previous version, where I had experimented with the "gamey investigation" layer. This commit's contents has since changed a lot since then (see commit #a993096's meta-message-center.ts file at this commit link: [a993096](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d).
 
-I had completely removed and changed some of the messages of the previous version, where I had experimented with the "gamey investigation" layer. This commit's contents has since changed a lot since then (see commit #a993096's meta-message-center.ts file at this commit link: [a993096](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d).
-
-If I have time, I'll draw up an aesthetically pleasing to look at tree of the commits' changes, but the gist of it is that in a short period of time (around 2 days), I tested a version of the game that I needed to see, and once I threw it up, I cleaned up the vomited materials and never spoke about it again. Like when you get a virus in a different country by eating the local's food - you throw up for 12 hours and then move on. 
+If I have time, I'll draw up an aesthetically pleasing to look at tree of the commits' changes (sorry Pippin for the slightly mess commit links, I can clean it up later), but the gist of it is that in a short period of time (around 2 days), I tested a version of the game that I needed to see, and once I threw it up, I cleaned up the vomited materials and never spoke about it again. Like when you get a virus in a different country by eating the local's food - you throw up for 12 hours and then move on. 
 
 Notice the language change in the main SMS conversations as well: [commit for main-quest.service.ts](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-1b0a6b9bce3cec8d0b95b61393d92b5a87fabfe5b48f909e017649e9174a4388)
 
@@ -301,6 +299,7 @@ DR. KROEN TAN: I APPRECIATE YOUR SENTIMENTS, BUT TO CLARIFY, I WAS ASKING IF SIN
 IRRATIONAL BELIEFS. AS YOU KNOW, BELIEFS ARE CONNECTED TO FEELINGS AND BEHAVIOURS. THOSE ARE BELIEFS THAT DO NOT HELP US UNDERSTAND THE WORLD IN A GOOD LIGHT, WHICH OFTEN BRINGS US DOWN.
 
 AUGUSTA VON LI: IRRATIONAL BELIEFS? THAT WE ARE NOT SINGING AND PRAISING THE BEAUTY OF CREATION EVERY INSTANT IS WHAT IRRATIONAL MEANS. DO YOU NOT SEE THE IRONY OF YOUR WORDS?
+
 DR. KROEN TAN: I AM AN AGNOSTIC, BUT I APPRECIATE WHAT YOU MEAN. WE SHOULD BE GRATEFUL ABOUT WHAT WE HAVE, FOR SURE. THIS WILL HELP YOU BECOME HAPPIER ACCORDING TO SCIENCE.
 
 AUGUSTA VON LI: NO, THAT IS NOT WHAT I MEANT. I WOULD ELABORATE, BUT PERHAPS WE ARE RUNNING OUT OF TIME.
