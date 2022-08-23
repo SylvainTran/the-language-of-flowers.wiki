@@ -253,4 +253,50 @@ The last commit further eliminates or reduces the text to a more minimalistic "e
 
 and THAT is the direction I was looking for. But through at least three different commits (actually a lot more than that), separated in time between those experiments (several days), I experienced a completely different version of my project. How can the designer be so unaware of what they want in advance? Why must the stormy sea push the boat under it? There was no way for me to plan these accurately. Because of my inexperience with this kind of UI project (aside from the previous speculative play project, I never worked on a fake UI game like this one), these manifestations of the general idea occurred in an evolutionary (as software evolution) way. I had to crawl and grasp and tatter for days in the dark, looking to seize and understand my own feelings and desires. The focus must be maintained for several days or weeks for this process to happen, I think. I previously mentioned (at the first meeting in May) context switching analogies in CS and design... I think if the designer responsible for prototyping 'context switches' between different projects, it's inevitable that the context switching process will incur doubt, confusion and entanglement. The exact measurements of this process could be analyzed and experimented upon, using the scientific method (mixed quantitative and qualitative), but as experientially as autobiographical research creation may reveal through my own case study, this is a highly charged process of maintained problem solving and mental activity for at least several days. The sleeping occurring between those days is also important. But anyways, this series of changes may be complete accidental, but I think the saying that you can write "from the seats of the chair", or analogously bottom-up iteration in programming, applies here leads to very intimate results as you discover things an incremental and evolutionary way. If there is a blank or writer's block, chasing the idea continuously with a club really seems to be something analogous in research creation, and is both a thing difficult and incredibly passionate to do.
 
-I want to provide more interesting analyses regarding my commits' development using a more structured approach and do the design moments commit tree visualization that I mentioned, but now I have to try finish up the next things in the project. I have at most a few days left...
+I want to provide more interesting analyses regarding my commits' development using a more structured approach and do the design moments commit tree visualization that I mentioned, but now I have to try finish up the next things in the project.
+
+The last interesting changes I wanted to drop: 
+
+Upon clicking the settings app, the player receives the following SMS text from Autumn:
+["Autumn: A user can root their phone to enable special functions. These functions are not otherwise possible for unrooted users.@end"],
+
+This is the sort of "metaphorical context based cue evocation" that I wanted to use in the project. The previous version was a talk at the level of the game's story or layer: 
+
+["Sixth3489: Thank you for trusting me.", "Your faith will be rewarded.@end"],
+
+...where the player would then continue to engage at the level of cooperating with Autumn to gain her trust and have her continue to divulge her secrets and location. For this project, it just didn't feel right in the end, which is why I changed it. The reminder of scope also directed this decision.
+
+Another example is the SMS text that the player receives upon clicking on the bible app for the first time:
+
+["Autumn: When it's wind and it rains, people go inside. When it's sunny, people go outside."]
+
+The literary style changed from the most important design moment that had that "game layer" context to help direct the player's attention (commit #fa092a66):
+
+"Brigadier General Maron", "John - Cyber Investigation Expert", "Your last assignment", "2022-06-02 13:37:00", "Congratulations on being hired for the job. This may be your most important contract: to find any digital traces or signatures pointing to the Queen's whereabouts or presence in the Net. John, we've just established a live link between your SPHINX and the Queen's last known meta device. You have remote and direct access to all the Queen's last installed apps and contacts. Please complete a C-PIC form with any information that may be useful in the investigation. Queen Augusta liked to use the handler 'Autumn' in her meta verses. Use whatever you can find. When you're ready, use the 'Star' icon in the navigation bar below to open the investigation form. Be aware that any ongoing and future messages from her last contacts will be intercepted and monitored along with any communications from Mission Control. - Brigadier General Maron"
+
+
+# The spiritual & religious design moments
+
+In this series of <li>s, I had outlined one of the main character's perspective on her faith in the form of a CBT session which the protagonist player discovers in an attachment file in the message center (removed the <li>s for clarity; the upper cases was meant to increase the message's intense/punchy/scary factor in an email attachment):
+
+CBT Session
+Therapist: Dr. Kroen Tan, MD
+
+DR. KROEN TAN: HAVE YOU IDENTIFIED ANY CORE BELIEFS SINCE OUR LAST MEETING?
+
+AUGUSTA VON LI: IF YOU HAD ASKED ME, DO YOU BELIEVE IN GOD? THIS WOULD HAVE BEEN MORE INTERESTING FOR THE BOTH OF US. PEOPLE OFTEN ASK EACH OTHER IF THEY BELIEVE IN GOD. DO YOU NOT SEE HOW RIDICULOUS THAT IS? OR DID YOU FORGET THE ENGLISH MEANING OF IT? IT IS AS IF YOU ASKED ME, DO YOU TRUST THIS PERSON THAT I'VE NEVER SEEN OR HEARD? OR DO YOU TRUST HIS WORD? HOW SHOULD I KNOW WHY I AM DOING THE THINGS THAT I'M DOING OR SAYING? HOW CAN I TRUST HIS WORDS IF I HAVE NOT HEARD THEM? BUT IF YOU HEARD HIM, AND KNOW HE EXISTS, THEN WHY DO YOU ASK? PERHAPS YOU NEED NOT TO BE CONVINCED, BUT RATHER A HUG FROM HIM? ARE YOU NOT LEFT WANTING INSIDE TOO AFTER A LOVED ONE LEAVES? YOU ASK BECAUSE BELIEVING STARTS WITH RECOGNITION, NOT IDEAS, BUT BOTH ARE SEEDS. NOW YOU SHOULD ASK ME, HOW DOES ONE RECOGNIZE GOD THEN?
+
+DR. KROEN TAN: I APPRECIATE YOUR SENTIMENTS, BUT TO CLARIFY, I WAS ASKING IF SINCE OUR LAST MEETING, YOU HAD IDENTIFIED ANY DISFUNCTIONAL OR 
+IRRATIONAL BELIEFS. AS YOU KNOW, BELIEFS ARE CONNECTED TO FEELINGS AND BEHAVIOURS. THOSE ARE BELIEFS THAT DO NOT HELP US UNDERSTAND THE WORLD IN A GOOD LIGHT, WHICH OFTEN BRINGS US DOWN.
+
+AUGUSTA VON LI: IRRATIONAL BELIEFS? THAT WE ARE NOT SINGING AND PRAISING THE BEAUTY OF CREATION EVERY INSTANT IS WHAT IRRATIONAL MEANS. DO YOU NOT SEE THE IRONY OF YOUR WORDS?
+DR. KROEN TAN: I AM AN AGNOSTIC, BUT I APPRECIATE WHAT YOU MEAN. WE SHOULD BE GRATEFUL ABOUT WHAT WE HAVE, FOR SURE. THIS WILL HELP YOU BECOME HAPPIER ACCORDING TO SCIENCE.
+
+AUGUSTA VON LI: NO, THAT IS NOT WHAT I MEANT. I WOULD ELABORATE, BUT PERHAPS WE ARE RUNNING OUT OF TIME.
+DR. KROEN TAN: YES, PLEASE ELABORATE ON YOUR IDEAS FOR OUR NEXT SESSION. CONSIDER THAT OTHERS MAY SHARE DIFFERENT BELIEFS.
+
+---
+
+All this was REMOVED in the subsequent commits despite the effort to write it. (I seem to have a large supply of writing inside, so this didn't matter too much to me).
+
+The Autumn character was meant to be the vessel for the spiritual & religious journey and theme of the game. That she becomes the catalyst for the protagonist's own faith journey was the goal. In the nearest commits, her role changes into a more "supportive / mysterious" character than before. Instead of being intense and aggressive about her beliefs, Autumn becomes this strangely sentient AI that sometimes gets possessed by both angels and demons, in turn. This turn of events and roles scaffolded my game design further, and allowed me to change my focus from the "disappeared biblical Harvard student hacker getting into touch with the player on their own hacked device" into the more supernatural "who is this that I'm even talking to right now?" version. The calm, fake emulated eOS operating system that invites the player to lower their guard and pick the rate of their experience can now be troubled and tossed around in unexpected, weird ways (the simulation of a realistic app into a supernaturally driven one). The reason for this approach was for the "dramatic factor" and the "subtlety factor" of the latter version, which I chose because it seemed to be more interesting than the "cyber hacker investigation" style. Does it do a better job at helping the player pray or think about God and faith? I don't know yet, but it's really interesting.
