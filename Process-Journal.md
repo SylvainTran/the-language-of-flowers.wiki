@@ -223,3 +223,34 @@ _Attachment to Evil_
 _Open air streams_
 
 _Flames in the Dark_
+
+
+### Tue, Aug. 23th, 2022. 11:17 AM
+
+So as I understand my project's materials more and more and erase or cut out pieces that could have been part of the whole, things get more interesting and intimate. 
+
+The most important and interesting design moment was definitely commit #a9930969454b02cb121278a0de6b9ebbf0e2364d (referred as #a993096 from now on). Here's the link to the commit's details: [Most Interesting Commit](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d)
+
+In that commit, for the specific script file [IntegrationTests/launcher/src/app/meta-message-center/meta-message-center.component.html](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-0bbfe934f8dae9f2a28b3fee2832a43b8fafeb82e66032053468bb665c204915), I completely removed and changed some of the messages of the previous version, where I had experimented with the "gamey investigation" layer. This commit's contents has since changed a lot since then (see commit #a993096's meta-message-center.ts file at this link: [a993096](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d).
+
+If I have time, I'll draw up an aesthetically pleasing to look at tree of the commits' changes, but the gist of it is that in a short period of time (around 2 days), I tested a version of the game that I needed to see, and once I threw it up, I cleaned up the vomited materials and never spoke about it again. Like when you get a virus in a different country by eating the local's food - you throw up for 12 hours and then move on. 
+
+Notice the language change in the main SMS conversations as well: [IntegrationTests/launcher/src/app/services/main-quest.service.ts](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-1b0a6b9bce3cec8d0b95b61393d92b5a87fabfe5b48f909e017649e9174a4388)
+
+The language keeps being reworked on and on again. Depending on how I make it sound, the whole experience feels different to me. This is obvious to more experienced designers, but I am still amazed at how powerful the written language is and how it can determine the direction of the whole application's experience.
+
+For example, upon finding out the "Neptunia" keyword, the player gets a SMS chat pop-up from the Autumn AI:
+
+["Sixth3489: Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you.", "Sixth3489: Are you having fun on that account?@waitReply", "Autumn: Hey... long time no talk. I haven't used this account in a while", "Sixth3489: You can stop pretending. I know who you are.@waitReply", "Autumn: Okay, so who am I?", "Sixth3489: John Cyfer. You work for the NSA.", "Sixth3489: I have the information that you seek. But you'll have to do what I say first.@waitReply", "Autumn: Why should I trust you?", "Sixth3489: I know how long you've been trying. You're in the dark. So take a chance.@cutLiveConnection&waitReply", "Autumn: How did you do that?", "Sixth3489: I know that device well. Go to the Settings app, and enable dev mode. Then root the phone. After that, activate the VPN app. We'll talk again once you do that.@end"]
+
+It changes from the previous 'biblical thriller hacker' vibe, to a more romanced, poetic version, regarding the same in-game SMS text event:
+
+["Autumn: I want to go there. A place of green springs and where the sun falls on people who love peace.", "Autumn: There is a place hidden that people call Neptunia. I was not able to find the exact location yet.@waitReply", "YOU: Maybe the place isn't meant to be discovered.", "Autumn: That's a good observation. I believe certain things... are meant to be secrets.", "Autumn: But we shouldn't stop looking for that place. It is there, somewhere. Don't you agree?@end"],
+
+The last commit further eliminates or reduces the text to a more minimalistic "evocation/poetics" style:
+
+["Autumn: There is the hidden place I long to see. A place of green springs and where the sun falls on people who love peace.", "Autumn: I was not able to find its exact location yet.@waitReply", "Cyfer: Are you sure there's such a place?", "Autumn: We see the stars as they are millions of years ago. Stars are ghosts of light.", "Autumn: And yet their beauty remains visible.@end"],
+
+and THAT is the direction I was looking for. But through at least three different commits (actually a lot more than that), separated in time between those experiments (several days), I experienced a completely different version of my project. How can the designer be so unaware of what they want in advance? Why must the stormy sea push the boat under it? There was no way for me to plan these accurately. Because of my inexperience with this kind of UI project (aside from the previous speculative play project, I never worked on a fake UI game like this one), these manifestations of the general idea occurred in an evolutionary (as software evolution) way. I had to crawl and grasp and tatter for days in the dark, looking to seize and understand my own feelings and desires. The focus must be maintained for several days or weeks for this process to happen, I think. I previously mentioned (at the first meeting in May) context switching analogies in CS and design... I think if the designer responsible for prototyping 'context switches' between different projects, it's inevitable that the context switching process will incur doubt, confusion and entanglement. The exact measurements of this process could be analyzed and experimented upon, using the scientific method (mixed quantitative and qualitative), but as experientially as autobiographical research creation may reveal through my own case study, this is a highly charged process of maintained problem solving and mental activity for at least several days. The sleeping occurring between those days is also important. But anyways, this series of changes may be complete accidental, but I think the saying that you can write "from the seats of the chair", or analogously bottom-up iteration in programming, applies here leads to very intimate results as you discover things an incremental and evolutionary way. If there is a blank or writer's block, chasing the idea continuously with a club really seems to be something analogous in research creation, and is both a thing difficult and incredibly passionate to do.
+
+I want to provide more interesting analyses regarding my commits' development using a more structured approach and do the design moments commit tree visualization that I mentioned, but now I have to try finish up the next things in the project. I have at most a few days left...
