@@ -229,13 +229,17 @@ _Flames in the Dark_
 
 So as I understand my project's materials more and more and erase or cut out pieces that could have been part of the whole, things get more interesting and intimate. 
 
-The most important and interesting design moment was definitely commit #a9930969454b02cb121278a0de6b9ebbf0e2364d (referred as #a993096 from now on). Here's the link to the commit's details: [Most Interesting Commit](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d)
+The most important and interesting design moment was definitely commit #a9930969454b02cb121278a0de6b9ebbf0e2364d (referred as #a993096 from now on). 
 
-In that commit, for the specific script file [IntegrationTests/launcher/src/app/meta-message-center/meta-message-center.component.html](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-0bbfe934f8dae9f2a28b3fee2832a43b8fafeb82e66032053468bb665c204915), I completely removed and changed some of the messages of the previous version, where I had experimented with the "gamey investigation" layer. This commit's contents has since changed a lot since then (see commit #a993096's meta-message-center.ts file at this link: [a993096](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d).
+Here's the link to the commit's details: [Most Interesting Commit](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d)
+
+In that commit, for the specific script file [here](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-0bbfe934f8dae9f2a28b3fee2832a43b8fafeb82e66032053468bb665c204915), 
+
+I had completely removed and changed some of the messages of the previous version, where I had experimented with the "gamey investigation" layer. This commit's contents has since changed a lot since then (see commit #a993096's meta-message-center.ts file at this commit link: [a993096](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d).
 
 If I have time, I'll draw up an aesthetically pleasing to look at tree of the commits' changes, but the gist of it is that in a short period of time (around 2 days), I tested a version of the game that I needed to see, and once I threw it up, I cleaned up the vomited materials and never spoke about it again. Like when you get a virus in a different country by eating the local's food - you throw up for 12 hours and then move on. 
 
-Notice the language change in the main SMS conversations as well: [IntegrationTests/launcher/src/app/services/main-quest.service.ts](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-1b0a6b9bce3cec8d0b95b61393d92b5a87fabfe5b48f909e017649e9174a4388)
+Notice the language change in the main SMS conversations as well: [commit for main-quest.service.ts](https://github.com/SylvainTran/the-language-of-flowers/commit/a9930969454b02cb121278a0de6b9ebbf0e2364d#diff-1b0a6b9bce3cec8d0b95b61393d92b5a87fabfe5b48f909e017649e9174a4388)
 
 The language keeps being reworked on and on again. Depending on how I make it sound, the whole experience feels different to me. This is obvious to more experienced designers, but I am still amazed at how powerful the written language is and how it can determine the direction of the whole application's experience.
 
@@ -270,14 +274,21 @@ Another example is the SMS text that the player receives upon clicking on the bi
 
 ["Autumn: When it's wind and it rains, people go inside. When it's sunny, people go outside."]
 
-The literary style changed from the most important design moment that had that "game layer" context to help direct the player's attention (commit #fa092a66):
+In a previous version of it (another sadly forgotten staged commit that I had changed twice which killed the first staged change in the commit), it roughly went like this:
+
+["Cyfer: Are you religious?", "Autumn: In the original sense, yes.", "Cyfer: I'm a agnostic. I just don't have the time to worry about that sort of thing.", "Autumn: How interesting that you mention time. Time is what religious people are pursuing to obtain all eternity."]
+
+But this felt condescending (which was in character for the previous version of Autumn's character - a very proud, religious hacker playing with the protagonist's head admist their own spiritual struggles), and aggressive or too direct, hence the last "soft rain observer commentary" version mentioned before. Again, the game version could have been part of a different project - a mature cyber thriller investigation (I have a lot of ideas for these...)
+
+Another example of literary style changes or evolution. From one of the most important design moment that had that "game layer" context to help direct the player's attention (commit #fa092a66):
 
 "Brigadier General Maron", "John - Cyber Investigation Expert", "Your last assignment", "2022-06-02 13:37:00", "Congratulations on being hired for the job. This may be your most important contract: to find any digital traces or signatures pointing to the Queen's whereabouts or presence in the Net. John, we've just established a live link between your SPHINX and the Queen's last known meta device. You have remote and direct access to all the Queen's last installed apps and contacts. Please complete a C-PIC form with any information that may be useful in the investigation. Queen Augusta liked to use the handler 'Autumn' in her meta verses. Use whatever you can find. When you're ready, use the 'Star' icon in the navigation bar below to open the investigation form. Be aware that any ongoing and future messages from her last contacts will be intercepted and monitored along with any communications from Mission Control. - Brigadier General Maron"
 
+I unfortunately forgot to stage and commit an intermediate version of the same discussion where instead of a super serious general talking down to the player and barking orders to them, it was a bandit space crew captain basically hollering profanities and curses about how writers are a bunch of idiots for revealing passwords in the game (the player was a person who had contributed in hacking the phone that you play in, and the space pirates made profits by selling these data as assets). The tone was much more comedic and entertaining, but it still didn't feel right. The last version of this conversation is basically a sibling's heartfelt congratulations (the protagonist has since become a woman) on the protagonist's new life on the Titan moon colony. Again, the tone of the story is just what changes the most in this project.
 
 # The spiritual & religious design moments
 
-In this series of <li>s, I had outlined one of the main character's perspective on her faith in the form of a CBT session which the protagonist player discovers in an attachment file in the message center (removed the <li>s for clarity; the upper cases was meant to increase the message's intense/punchy/scary factor in an email attachment):
+In this series of lists in the message center, I had outlined one of the main character's perspective on her faith in the form of a CBT session which the protagonist player discovers in an attachment file in the message center (removed the list elements for clarity; the upper cases was meant to increase the message's intense/punchy/scary factor in an email attachment):
 
 CBT Session
 Therapist: Dr. Kroen Tan, MD
