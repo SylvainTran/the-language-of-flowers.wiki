@@ -310,3 +310,12 @@ DR. KROEN TAN: YES, PLEASE ELABORATE ON YOUR IDEAS FOR OUR NEXT SESSION. CONSIDE
 All this was REMOVED in the subsequent commits despite the effort to write it. (I seem to have a large supply of writing inside, so this didn't matter too much to me).
 
 The Autumn character was meant to be the vessel for the spiritual & religious journey and theme of the game. That she becomes the catalyst for the protagonist's own faith journey was the goal. In the nearest commits, her role changes into a more "supportive / mysterious" character than before. Instead of being intense and aggressive about her beliefs, Autumn becomes this strangely sentient AI that sometimes gets possessed by both angels and demons, in turn. This turn of events and roles scaffolded my game design further, and allowed me to change my focus from the "disappeared biblical Harvard student hacker getting into touch with the player on their own hacked device" into the more supernatural "who is this that I'm even talking to right now?" version. The calm, fake emulated eOS operating system that invites the player to lower their guard and pick the rate of their experience can now be troubled and tossed around in unexpected, weird ways (the simulation of a realistic app into a supernaturally driven one). The reason for this approach was for the "dramatic factor" and the "subtlety factor" of the latter version, which I chose because it seemed to be more interesting than the "cyber hacker investigation" style. Does it do a better job at helping the player pray or think about God and faith? I don't know yet, but it's really interesting.
+
+
+### Fri, Aug. 26th, 2022. 6:44 PM
+
+IT RUNS ON HEROKU IN A DoCkeR ImAgE! [GAME IN A DOCKER IMAGE](https://thelanguageofflowers-2-a.herokuapp.com/)
+
+The slug size being too large (709mb+ over the 500mb cap) for Heroku, I faced the choice of finding another host and scrapping 2 days of Heroku work, or get around the slug problem by using Docker. Docker is amazing, that is all I will say. It was all worth it
+
+Now that my local development is fully mirrored on the real production remote server, I can focus on finishing off the last bits of the project and scaling the progression a bit.
